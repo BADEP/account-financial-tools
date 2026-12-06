@@ -3,10 +3,7 @@
 
 {
     "name": "Account Lock Date Update",
-    "summary": (
-        "Allow an Account adviser to update locking date without having access "
-        "to all technical settings"
-    ),
+    "summary": "Update accounting lock dates without access to technical settings",
     "version": "20.0.1.0.0",
     "license": "AGPL-3",
     "author": "ACSONE SA/NV, Odoo Community Association (OCA)",
@@ -14,7 +11,7 @@
     "installable": True,
     "depends": ["account"],
     "data": [
-        "wizards/account_update_lock_date.xml",
         "security/ir.access.csv",
+        "wizards/account_update_lock_date.xml",
     ],
 }

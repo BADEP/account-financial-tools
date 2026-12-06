@@ -16,12 +16,12 @@
     "depends": ["account"],
     "development_status": "Mature",
     "data": [
+        "security/ir.access.csv",
         "data/sequence.xml",
         "report/report.xml",
         "report/report_checkdeposit.xml",
         "views/account_check_deposit_view.xml",
         "views/account_move_line_view.xml",
-        "security/ir.access.csv",
     ],
     "installable": True,
 }
